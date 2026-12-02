@@ -2,7 +2,7 @@
 
 # 👨‍💻 Pedro Araújo
 
-### Software Engineering Student | Java • Python • Git & GitHub
+### Software Engineering Student | Java • SQL • Git & GitHub
 
 ```text
 ╭──────────────────────────────────────────╮
@@ -35,9 +35,9 @@ public class PedroAraujo {
     String universidade = "UNIVEL";
 
     String[] estudando = {
-        "Java",
-        "Python",
-        "Programação Orientada a Objetos",
+        "Java (Spring Boot, JPA e Hibernate)",
+        "SQL e MySQL",
+        "APIs REST",
         "Algoritmos",
         "Git & GitHub"
     };
@@ -49,13 +49,13 @@ public class PedroAraujo {
 }
 ```
 
-Sou estudante de **Engenharia de Software na UNIVEL**, direcionando minha formação para desenvolvimento de software.
+Sou estudante de **Engenharia de Software na UNIVEL (3º semestre)**, direcionando minha formação para desenvolvimento de software.
 
-Minha trajetória profissional começou no ambiente industrial, onde adquiri experiência prática com **eletrônica, automação, montagem, testes e manutenção de equipamentos**.
+Minha trajetória profissional começou no ambiente industrial, onde adquiri experiência prática com **suporte técnico, eletrônica, automação, testes de equipamentos e uso diário de ERP**.
 
 Atualmente, busco conectar essa experiência com o desenvolvimento de sistemas, criando uma base sólida em **programação, algoritmos e engenharia de software**.
 
-Tenho desenvolvido projetos acadêmicos e pessoais utilizando principalmente **Java e Python**, além de **Git e GitHub** para versionamento e colaboração.
+Tenho desenvolvido projetos acadêmicos e pessoais com **Java, MySQL e Python**, além de **Git e GitHub** para versionamento e colaboração. Busco **estágio ou vaga júnior** em desenvolvimento de sistemas.
 
 ---
 
@@ -65,7 +65,7 @@ Tenho desenvolvido projetos acadêmicos e pessoais utilizando principalmente **J
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=java,python" />
+<img src="https://skillicons.dev/icons?i=java,python,mysql,maven" />
 
 ### Tools
 
@@ -75,9 +75,9 @@ Tenho desenvolvido projetos acadêmicos e pessoais utilizando principalmente **J
 
 <br>
 
-**Conhecimentos em desenvolvimento:**
+**Prática:** `Java (POO)` • `SQL e MySQL básico` • `JDBC` • `Git e GitHub`
 
-`Programação Orientada a Objetos` • `Algoritmos` • `Desenvolvimento de Software` • `Desenvolvimento Web`
+**Em estudo:** `Spring Boot` • `JPA e Hibernate` • `APIs REST` • `JavaScript`
 
 ---
 
@@ -85,44 +85,48 @@ Tenho desenvolvido projetos acadêmicos e pessoais utilizando principalmente **J
 
 ### 🧩 [LeanOS](https://github.com/araujopedro3/LeanOS)
 
-Projeto desenvolvido em equipe com foco na aplicação prática de conceitos de **Engenharia de Software**, organização do processo de desenvolvimento e colaboração utilizando **Git e GitHub**.
+MVP web de **gestão de processos e melhoria contínua**, desenvolvido em equipe de 8 pessoas no Projeto Integrador. Reúne dashboard, medições de tempo por etapa, planos de melhoria e indicadores. Meu papel: **DevOps** (versionamento com Git e GitHub e publicação).
+
+**Tecnologias:** `React` • `TypeScript` • `Next.js` • `Vercel`
 
 ---
 
-### 📊 [Análise de Desempenho de Algoritmos de Busca](https://github.com/araujopedro3/-Projeto-Big-Data-)
+### ⚖️ [ScaleTrack](https://github.com/araujopedro3/ScaleTrack)
 
-Projeto desenvolvido em **Python** para analisar e comparar o desempenho de diferentes algoritmos de busca em listas de diferentes tamanhos.
+Sistema em **Java e MySQL** para controle do ciclo de vida de balanças, com regras que vêm do meu trabalho: testes obrigatórios com validade de 3 meses, células de carga, substituições e manutenção. *Em desenvolvimento.*
 
-Algoritmos analisados:
-
-- Busca Sequencial
-- Jump Search
-- Busca Binária
-
-Métricas analisadas:
-
-- Tempo de execução
-- Número de comparações
-- Comportamento conforme o aumento do volume de dados
-
-**Tecnologias:**
-
-`Python` • `Pandas` • `Matplotlib`
+**Tecnologias:** `Java 21` • `Maven` • `MySQL` • `JDBC`
 
 ---
 
-### ☕ [Atividades em Java](https://github.com/araujopedro3/Atividades-em-Java)
+### 📚 [Sistema de Biblioteca](https://github.com/araujopedro3/Sistema-Biblioteca)
 
-Repositório destinado às atividades e exercícios desenvolvidos durante meus estudos de **Java**.
+Sistema de console para gerenciar acervo, usuários e empréstimos, com prazo, renovações e multa por atraso. Usa herança, classe abstrata, interface genérica e polimorfismo.
 
-Conteúdos praticados:
+**Tecnologias:** `Java 17` • `Maven` • `POO`
 
-- Sintaxe Java
-- Estruturas condicionais
-- Estruturas de repetição
-- Métodos
-- Classes e objetos
-- Programação Orientada a Objetos
+---
+
+### 🛒 [Sistema de Gerenciamento de Loja](https://github.com/araujopedro3/trabalhoLoja)
+
+CRUD de clientes e produtos (eletrodomésticos e móveis) com o padrão **DAO**, interfaces, herança e abstração.
+
+**Tecnologias:** `Java` • `Maven` • `POO`
+
+---
+
+### 📊 [Busca de Dados em Escala](https://github.com/araujopedro3/-Projeto-Big-Data-)
+
+Trabalho de Big Data que compara busca sequencial, Jump Search e busca binária com **índice hash** e **PySpark**, e inclui um **pipeline ETL** para limpar chaves de dados reais e sujos.
+
+**Tecnologias:** `Python` • `Pandas` • `NumPy` • `Matplotlib` • `PySpark`
+
+---
+
+## 🎓 Certificações
+
+- **Java Completo: do Zero ao Profissional + Projetos**, Udemy, 77 horas, out. 2026
+- **Programação Web (HTML, CSS, JavaScript, Git e GitHub)**, Faculdade Rocketseat, 12 horas, mar. 2026
 
 ---
 
@@ -130,18 +134,18 @@ Conteúdos praticados:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,git,github" />
+<img src="https://skillicons.dev/icons?i=java,spring,mysql,git,github" />
 
 </div>
 
 <br>
 
 ```text
-> Java
-> Programação Orientada a Objetos
-> Python
+> Spring Boot
+> JPA e Hibernate
+> SQL e MySQL
+> APIs REST
 > Algoritmos
-> Git & GitHub
 > Engenharia de Software
 ```
 
@@ -156,9 +160,9 @@ Antes de direcionar minha carreira para desenvolvimento de software, construí e
 ```text
 ⚡ Eletrônica
 ⚙️ Automação Industrial
-🔧 Montagem e manutenção de equipamentos
-🧪 Testes de equipamentos
-📊 Sistemas de controle e gestão
+🔧 Suporte técnico a clientes
+🧪 Testes e validação de equipamentos
+📊 ERP e sistemas de controle e gestão
 ```
 
 Meu objetivo é utilizar essa experiência prática junto à Engenharia de Software para desenvolver soluções que conectem **software, automação e eficiência de processos**.
@@ -168,11 +172,10 @@ Meu objetivo é utilizar essa experiência prática junto à Engenharia de Softw
 ## 🎯 Current Goals
 
 ```text
-[01] Evoluir em Java e Programação Orientada a Objetos
-[02] Aprimorar meus conhecimentos em Python
-[03] Desenvolver projetos práticos
-[04] Aprofundar conhecimentos em Git e GitHub
-[05] Construir experiência profissional em desenvolvimento
+[01] Construir uma API REST com Spring Boot e MySQL
+[02] Aprofundar SQL e testes automatizados
+[03] Concluir o ScaleTrack e o sistema da loja
+[04] Conquistar estágio ou vaga júnior em desenvolvimento
 ```
 
 ---
