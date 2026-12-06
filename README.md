@@ -70,11 +70,3 @@ Compara busca sequencial, Jump Search e busca binária com **índice hash** e **
 
 - **Java Completo: do Zero ao Profissional + Projetos**, Udemy, 77 h, out. 2026
 - **Programação Web (HTML, CSS, JavaScript, Git e GitHub)**, Faculdade Rocketseat, 12 h, mar. 2026
-
----
-
-## Próximos passos
-
-- Concluir o ScaleTrack
-- Ampliar a cobertura de testes e usar Docker nos projetos
-- Conquistar um estágio ou vaga júnior em desenvolvimento
