@@ -35,7 +35,7 @@ MVP web de gestão de processos e melhoria contínua (dashboard, tempo por etapa
 
 `React` `TypeScript` `Next.js` `Vercel`
 
-### 📊 [Busca de Dados em Escala](https://github.com/araujopedro3/-Projeto-Big-Data-)
+### 📊 [Busca de Dados em Escala](https://github.com/araujopedro3/busca-dados-escala)
 
 Compara busca sequencial, Jump Search e busca binária com **índice hash** e **PySpark**, e inclui um **pipeline ETL** para limpar chaves de dados reais e sujos.
 
