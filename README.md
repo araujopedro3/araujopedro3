@@ -10,6 +10,17 @@ Desenvolvo sistemas em Java e Spring Boot com MySQL. **Procuro estágio ou vaga 
 <a href="https://www.linkedin.com/in/pedro-araujo3">
   <img src="https://img.shields.io/badge/LinkedIn-Pedro%20Araújo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
+<a href="https://araujopedro3.github.io/portfolio/">
+  <img src="https://img.shields.io/badge/Ver%20portfólio-0071E3?style=for-the-badge" alt="Ver portfólio">
+</a>
+
+<br><br>
+
+<a href="https://araujopedro3.github.io/portfolio/">
+  <img src="https://araujopedro3.github.io/portfolio/capa.jpg" width="720" alt="Portfólio de Pedro Araújo: ScaleTrack em um notebook e em um celular">
+</a>
+
+**Pedro Araujo** | [pedro.araujo3@icloud.com](mailto:pedro.araujo3@icloud.com)
 
 </div>
 
@@ -17,9 +28,15 @@ Desenvolvo sistemas em Java e Spring Boot com MySQL. **Procuro estágio ou vaga 
 
 ## Projetos em destaque
 
+### 🚚 [Gestão de Frota](https://github.com/araujopedro3/gestao-frota)
+
+**Em uso por cliente.** Controla viagens, caminhões, motoristas, despesas e recebimentos. O motorista usa no celular mesmo sem internet (PWA), e os dados sincronizam quando a conexão volta. O gestor acompanha custo por KM, consumo e lucro.
+
+`Java 21` `Spring Boot 4` `Spring Security` `JPA` `Flyway` `PostgreSQL` `React 19` `TypeScript` `Docker` `JUnit` `Testcontainers`
+
 ### 🏪 [Sistema de Gestão para Loja de Roupas](https://github.com/araujopedro3/Sistema-Gestao-Loja)
 
-Sistema web completo para o dia a dia de uma loja: **PDV**, produtos com grade e estoque, caderneta (fiado), contas a pagar, fluxo de caixa e relatórios. O PDV funciona sem conexão (PWA), e o sistema faz backup cifrado diário no Google Drive. Em produção, um único `.jar` serve a API e o frontend, e um script instala tudo no computador da loja.
+**Em uso por cliente.** Sistema web completo para o dia a dia de uma loja: **PDV**, produtos com grade e estoque, caderneta (fiado), contas a pagar, fluxo de caixa e relatórios. O PDV funciona sem conexão (PWA), e o sistema faz backup cifrado diário no Google Drive. Em produção, um único `.jar` serve a API e o frontend, e um script instala tudo no computador da loja.
 
 `Java 21` `Spring Boot 3` `Spring Security` `JPA` `Flyway` `MySQL 8` `React 19` `TypeScript` `Tailwind` `JUnit` `Mockito` `Playwright`
 
